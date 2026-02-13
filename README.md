@@ -18,7 +18,7 @@ A responsive signup form built using **Bootstrap 4**.
 
 ## Live Demo
 
-(After GitHub Pages — you will paste link here)
+https://amritheshsiva.github.io/signup-bootstrap-ui/
 
 ## Preview
 
