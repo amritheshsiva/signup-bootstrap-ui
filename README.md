@@ -22,4 +22,4 @@ A responsive signup form built using **Bootstrap 4**.
 
 ## Preview
 
-![Preview](screenshot.png)
+<img width="1080" height="713" alt="image" src="https://github.com/user-attachments/assets/067fbc7b-e77c-4b21-b3a4-27085d12ac90" />
